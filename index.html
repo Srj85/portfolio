@@ -283,7 +283,7 @@ document.getElementById('tlc').insertAdjacentHTML('afterbegin',T.map(r=>`<div cl
 const tc=document.getElementById('tc');
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const t0=performance.now();const p=n=>String(n).padStart(2,'0');const tick=()=>{const s=Math.floor(((performance.now()-t0)/1000)%10*20);tc.textContent=`00:${p(Math.floor(s/60))}:${p(s%60)}`;requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 
-const V={long:['oL-FQrlWu6c','IFsB_eE72Rw','jGkIuxr_Ifs','AqpS3sqq0Rc','vIOUUD7uSRk','nip6FXrTSds'],short:['XNvXqpryrTE','6sndG8DcQPs','lFakBKVEfUA','qowFPrbFz5A','Lhi4VweDCPc'],sab:['5-SfL3xNQso','qiOKqEadVpk']};
+const V={long:['oL-FQrlWu6c','IFsB_eE72Rw','jGkIuxr_Ifs','AqpS3sqq0Rc','vIOUUD7uSRk','nip6FXrTSds'],short:['NTRW9tIxC2A','Wrb6qNiK998','XNvXqpryrTE','6sndG8DcQPs','lFakBKVEfUA','qowFPrbFz5A','Lhi4VweDCPc'],sab:['5-SfL3xNQso','qiOKqEadVpk']};
 const LBL={long:['YouTube long-form','16:9'],short:['YouTube Short','9:16'],sab:['Sab Ka Gyan','16:9']};
 const G=[['#ffd6e7','#c8b8ff','#8f7bff'],['#fff1b8','#ffcf8a','#ff9a6b'],['#c9f4dd','#8fe3c0','#4fc3a1'],['#dcd3ff','#a995ff','#6b4dff'],['#ffdcc8','#ffb3c7','#e889b8'],['#d6f0ff','#9fd0ff','#6aa8ff']];
 let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
