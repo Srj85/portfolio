@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarfraj Shaikh Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15131c);--ink:light-dark(#1e1a2e,#f4f1ff);--soft:light-dark(#5f5a72,#b9b3cc);--line:light-dark(#ece9f3,#2a2638);--card:light-dark(#f7f5fc,#1d1a27);--lilac:light-dark(#ece6ff,#231d38);--butter:light-dark(#fff1b8,#2e2813);--mint:light-dark(#c9f4dd,#132a20);--peach:light-dark(#ffdcc8,#2d1d15);--vio:#6b4dff;--sh:0 24px 48px -20px #2b1f6b55}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(28px,3.8vw,44px)}
+h3{font-size:19px;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,96px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:700 16px "DM Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.pri{background:var(--vio);color:#fff;box-shadow:0 10px 24px -10px #6b4dff}
+.sec{background:var(--bg);color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--lilac);border-radius:0 0 40px 40px}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-bottom:clamp(32px,5vw,64px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px Unbounded,sans-serif;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:11px;background:radial-gradient(circle at 30% 25%,#a995ff,#6b4dff 60%,#4a2fd9);display:grid;place-items:center;box-shadow:0 6px 14px -6px #6b4dff}
+.logo i::after{content:"";margin-left:3px;border:6px solid transparent;border-left:9px solid #fff;border-right:0}
+.links{display:flex;flex-wrap:wrap;gap:2px 6px;background:var(--bg);border-radius:999px;padding:5px}
+.links a{text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:500;font-size:15px}
+.links a:hover{background:var(--lilac)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px 48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--bg);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;margin-bottom:22px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#2fcf7f;box-shadow:0 0 0 4px #2fcf7f33}
+.hgrid h1{font-size:clamp(36px,5.2vw,62px)}
+.hgrid h1 span{display:inline-block;background:var(--butter);border-radius:14px;padding:0 .18em;transform:rotate(-2deg)}
+.hgrid p{margin:20px 0 26px;max-width:46ch;color:var(--soft);font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band" id="top">
+ <div class="wrap">
+  <nav>
+   <a class="logo" href="#top"><i></i>Sarfraj Shaikh</a>
+   <div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="hgrid">
+   <div>
+    <span class="pill"><i></i>Open to select projects</span>
+    <h1>AI video editor who makes videos people <span>finish.</span></h1>
+    <p>I grew my own Hinglish YouTube channel to 205K subscribers. Now I make trending YouTube videos, ads, SaaS explainers, motion graphics and AI videos for creators and brands, fast and at fair value.</p>
+    <div class="cta"><a class="btn pri" href="#work">See my work</a><a class="btn sec" href="#contact">Say hello</a></div>
+   </div>
+
+<style>
+.stage{position:relative;aspect-ratio:1.12;perspective:1400px}
+.scr{position:absolute;left:4%;top:10%;width:72%;aspect-ratio:16/10;border-radius:22px;background:#1e1a2e;padding:10px;box-shadow:var(--sh),inset 0 1px 0 #ffffff22;transform:rotateY(-14deg) rotateX(6deg);animation:float 7s ease-in-out infinite}
+.scr .in{position:relative;height:100%;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 78% 22%,#ffb38a 0 14%,transparent 15%),radial-gradient(120% 90% at 20% 100%,#6b4dff,transparent 60%),linear-gradient(160deg,#ffd6e7,#c8b8ff 55%,#8f7bff)}
+.scr .in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scr .tc{position:absolute;left:12px;top:10px;font-size:12px;font-weight:700;color:#fff;background:#1e1a2e99;border-radius:6px;padding:2px 7px;font-variant-numeric:tabular-nums}
+.ph{position:absolute;right:4%;top:2%;width:28%;aspect-ratio:9/18.5;border-radius:26px;background:#1e1a2e;padding:7px;box-shadow:var(--sh);transform:rotate(7deg);animation:float 7s ease-in-out -3s infinite}
+.ph .in{height:100%;border-radius:20px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 34%,#fff 0 9%,transparent 10%),radial-gradient(circle at 50% 34%,#2fcf7f 0 26%,transparent 27%),linear-gradient(180deg,#c9f4dd,#7fe0b0)}
+.ph .in b{position:absolute;left:10%;right:10%;top:60%;text-align:center;font:700 clamp(9px,1.05vw,12px)/1.25 Unbounded,sans-serif;color:#1e1a2e}
+.ph .in u{position:absolute;left:12%;right:12%;bottom:8%;height:4px;border-radius:2px;background:#1e1a2e33;overflow:hidden}
+.ph .in u::after{content:"";position:absolute;inset:0;width:55%;background:#1e1a2e}
+.orb{position:absolute;left:58%;top:52%;width:17%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff6 0 12%,transparent 13%),radial-gradient(circle at 35% 30%,#ffe066,#ffb020 55%,#e57f00);box-shadow:0 18px 30px -12px #e57f00aa;display:grid;place-items:center;animation:float 6s ease-in-out -1s infinite}
+.orb::after{content:"";margin-left:12%;border:clamp(8px,1.3vw,14px) solid transparent;border-left:clamp(13px,2vw,22px) solid #fff;border-right:0}
+.tlc{position:absolute;left:0;right:12%;bottom:0;background:var(--bg);border-radius:20px;padding:14px 16px;box-shadow:var(--sh);display:grid;gap:7px}
+.tlc .row{position:relative;height:16px;border-radius:5px;background:var(--line)}
+.tlc .row i{position:absolute;top:0;bottom:0;border-radius:5px}
+.tlc .head{position:absolute;top:8px;bottom:8px;width:2px;background:var(--vio);border-radius:2px;left:16px;animation:play 10s linear infinite}
+.tlc .head::before{content:"";position:absolute;top:-5px;left:-4px;width:10px;height:10px;border-radius:50%;background:var(--vio)}
+.stk{position:absolute;font:600 13px Unbounded,sans-serif;padding:8px 13px;border-radius:999px;box-shadow:0 10px 20px -10px #2b1f6b66;white-space:nowrap;color:#1e1a2e}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes play{to{left:calc(100% - 18px)}}
+</style>
+   <div class="stage" aria-label="Illustration of a video being edited for YouTube and Shorts">
+    <div class="scr"><div class="in"><img src="img/pajero.jpg" alt="Thumbnail for The Rise and Fall of Pajero" onerror="this.remove()"><span class="tc" id="tc">00:01:24</span></div></div>
+    <div class="ph"><div class="in"><b>Ye logo 100 saal purana hai</b><u></u></div></div>
+    <div class="orb"></div>
+    <div class="tlc" id="tlc"><div class="head"></div></div>
+    <span class="stk" style="left:-2%;top:2%;background:#fff1b8;transform:rotate(-6deg)">AI video</span>
+    <span class="stk" style="left:46%;top:-2%;background:#c9f4dd;transform:rotate(4deg)">Shorts</span>
+    <span class="stk" style="right:-2%;bottom:30%;background:#ffdcc8;transform:rotate(-5deg)">Motion GFX</span>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.fc{border-radius:24px;padding:22px 22px 24px}
+.fc b{display:block;font:700 clamp(26px,3vw,36px)/1.05 Unbounded,sans-serif;letter-spacing:-.02em}
+.fc p{margin:8px 0 0;font-size:15px;color:var(--soft)}
+</style>
+<section class="band facts">
+ <div class="wrap">
+  <div class="fc" style="background:var(--butter)"><b>205K</b><p>subscribers on Sab Ka Gyan, my own Hinglish channel</p></div>
+  <div class="fc" style="background:var(--mint)"><b>Many</b><p>YouTube channels set up and grown from zero</p></div>
+  <div class="fc" style="background:var(--peach)"><b>16:9 + 9:16</b><p>long videos, Shorts, Reels and LinkedIn videos</p></div>
+  <div class="fc" style="background:var(--lilac)"><b>A to Z</b><p>idea, script, voiceover, edit, motion graphics, delivery</p></div>
+ </div>
+</section>
+
+<style>
+.whead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 32px;margin-bottom:30px}
+.whead p{margin:10px 0 0;color:var(--soft);max-width:50ch}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;background:var(--card);border-radius:999px;padding:5px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:600 15px "DM Sans",sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--vio);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
+.grid.short{grid-template-columns:repeat(auto-fill,minmax(min(46%,200px),1fr))}
+.vc{display:block;text-decoration:none;border-radius:24px;padding:10px;background:var(--card);transition:transform .25s,box-shadow .25s}
+.vc:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:var(--sh)}
+.th{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden}
+.short .th{aspect-ratio:9/16}
+.th .blob{position:absolute;border-radius:50%;filter:blur(.5px)}
+.th .sph{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffffffcc 0 10%,transparent 11%),radial-gradient(circle at 35% 30%,#ffffff,#e9e4ff 60%,#b9adff);box-shadow:0 14px 24px -10px #2b1f6b88;display:grid;place-items:center;transition:transform .25s}
+.vc:hover .sph{transform:scale(1.1)}
+.th .sph::after{content:"";margin-left:5px;border:11px solid transparent;border-left:17px solid #6b4dff;border-right:0}
+.fmt{position:absolute;left:12px;top:12px;background:#ffffffe6;color:#1e1a2e;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
+.vm{padding:12px 8px 6px;display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.vm b{font-weight:700}
+.vm span{color:var(--vio);white-space:nowrap;font-weight:700}
+.feat{padding-top:0}
+.fhead p{margin:10px 0 0;color:var(--soft);max-width:52ch}
+.fgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.fcard{background:var(--card);border-radius:28px;padding:12px;transition:transform .25s,box-shadow .25s}
+.fcard:hover{transform:translateY(-4px) rotate(.4deg);box-shadow:var(--sh)}
+.fcard img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
+.fcard div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;padding:14px 8px 6px}
+.fcard b{font:600 17px Unbounded,sans-serif;letter-spacing:-.01em}
+.fcard em{font-style:normal;font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;color:#1e1a2e}
+@media(max-width:760px){.fgrid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band feat" id="featured">
+ <div class="wrap">
+  <div class="fhead"><h2>Thumbnails that get the click</h2><p>Recent long-form YouTube thumbnails, built for curiosity and readability on small screens.</p></div>
+  <div class="fgrid2">
+   <figure class="fcard" style="margin:0"><img src="img/pajero.jpg" alt="YouTube thumbnail: The Rise and Fall of Pajero, India's legendary SUV" loading="lazy" onerror="this.closest('figure').remove()"><div><b>The Rise and Fall of Pajero</b><em style="background:#ffdcc8">Auto story</em></div></figure>
+   <figure class="fcard" style="margin:0"><img src="img/haldiram.jpg" alt="YouTube thumbnail: Haldiram's Blueprint" loading="lazy" onerror="this.closest('figure').remove()"><div><b>Haldiram's Blueprint</b><em style="background:#fff1b8">Business story</em></div></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="work">
+ <div class="wrap">
+  <div class="whead">
+   <div><h2>Selected edits</h2><p>Real videos I edited, from long-form YouTube to Shorts. Tap any card to watch it on YouTube.</p></div>
+   <div class="tabs" role="group" aria-label="Filter videos">
+    <button class="tab" id="t-long" data-k="long" aria-pressed="true">Long-form</button>
+    <button class="tab" id="t-short" data-k="short" aria-pressed="false">Shorts</button>
+    <button class="tab" id="t-sab" data-k="sab" aria-pressed="false">Sab Ka Gyan</button>
+   </div>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<style>
+.recent{background:var(--butter);border-radius:40px;margin-inline:max(2vw,8px)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 56px}
+.rgrid>div:first-child p{color:var(--soft);margin:12px 0 0}
+.rlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.ri{background:var(--bg);border-radius:20px;padding:18px 18px 20px}
+.ri em{display:inline-block;font-style:normal;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:10px;color:#1e1a2e}
+.ri b{display:block;font-weight:700;margin-bottom:4px}
+.ri p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band recent">
+ <div class="wrap rgrid">
+  <div><h2>Recent projects</h2><p>A mix of what I made this year for my channels and for clients. Client names are kept private.</p></div>
+  <div class="rlist" id="rlist"></div>
+ </div>
+</section>
+
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.s{border-radius:24px;padding:24px;background:var(--card);transition:transform .25s}
+.s:hover{transform:translateY(-4px)}
+.s svg{width:76px;height:76px;display:block;margin-bottom:14px}
+.s h3{margin-bottom:8px}
+.s p{margin:0;font-size:15px;color:var(--soft)}
+.lead{max-width:60ch;margin:12px 0 0;color:var(--soft)}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>What I can make for you</h2>
+  <p class="lead">One person, the whole pipeline. Send the idea or the raw footage, and you get back a finished video ready to post.</p>
+  <div class="sgrid" id="sgrid"></div>
+ </div>
+</section>
+
+<style>
+.proc{background:var(--mint);border-radius:40px;margin-inline:max(2vw,8px)}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.pc{background:var(--bg);border-radius:22px;padding:22px;position:relative}
+.pc i{display:block;width:44px;height:44px;border-radius:14px;margin-bottom:14px;box-shadow:inset 0 -4px 0 #0000001f}
+.pc h3{margin-bottom:6px}
+.pc p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proc" id="process">
+ <div class="wrap">
+  <h2>How a project runs</h2>
+  <p class="lead">Clear steps and early drafts, so nothing surprises you at the end.</p>
+  <div class="pgrid">
+   <div class="pc"><i style="background:#fff1b8"></i><h3>Brief</h3><p>We agree the goal, audience, length, format, references and deadline in one short call or chat.</p></div>
+   <div class="pc"><i style="background:#ffdcc8"></i><h3>Script and look</h3><p>Hook, script or edit plan, style frames and voiceover, in Hinglish or English.</p></div>
+   <div class="pc"><i style="background:#c8b8ff"></i><h3>Edit and motion</h3><p>Cuts, captions, motion graphics, AI visuals, music and sound, sent in parts for quick checks.</p></div>
+   <div class="pc"><i style="background:#9fe6bf"></i><h3>Deliver</h3><p>Final exports for YouTube, Shorts, Reels or LinkedIn, with one round of changes included.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 40px;margin-top:30px}
+.wgrid h3{margin-bottom:8px}
+.wgrid p{margin:0;color:var(--soft)}
+.wgrid div{border-top:3px solid var(--ink);padding-top:16px}
+</style>
+<section class="band">
+ <div class="wrap">
+  <h2>Why creators and teams work with me</h2>
+  <div class="wgrid">
+   <div><h3>I think like a creator</h3><p>I grew my own channel, so I edit for retention: a strong hook, quick pacing and a reason to keep watching.</p></div>
+   <div><h3>AI where it helps</h3><p>AI visuals, voice and code-built motion graphics give more polish in less time.</p></div>
+   <div><h3>Fast and fair</h3><p>Quick turnarounds and pricing that works for creators as well as companies.</p></div>
+   <div><h3>Hinglish and English</h3><p>Scripts, captions and voiceovers that sound natural to Indian and global audiences.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{padding-top:0}
+.cbig{background:var(--lilac);border-radius:40px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.cbig h2{font-size:clamp(32px,4.6vw,56px)}
+.cbig p{margin:16px 0 0;max-width:50ch;color:var(--soft)}
+.cbox{background:var(--bg);border-radius:24px;padding:22px;display:grid;gap:12px;box-shadow:var(--sh)}
+.cbox .btn{justify-content:center}
+.ghost{background:var(--card);color:var(--ink)}
+.cbox small{color:var(--soft);font-size:13px;overflow-wrap:anywhere;text-align:center}
+#msg{min-height:20px;font-size:14px;color:var(--vio);text-align:center;font-weight:600}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:14px;color:var(--soft);padding:28px 4px 0}
+@media(max-width:860px){.cbig{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div class="cbig">
+   <div>
+    <h2>Got a video in mind?</h2>
+    <p>Need a YouTube edit, a thumbnail, an ad, a SaaS explainer or an AI video? Send me a message and let's talk about your idea.</p>
+   </div>
+   <div class="cbox">
+    <a class="btn pri" href="https://www.linkedin.com/in/sarfraj-shaikh-59870b194/">Message me on LinkedIn</a>
+    <button class="btn ghost" id="copy" type="button">Copy my LinkedIn link</button>
+    <div id="msg" aria-live="polite"></div>
+    <small>linkedin.com/in/sarfraj-shaikh-59870b194</small>
+   </div>
+  </div>
+  <footer><span>© 2026 Sarfraj Shaikh · AI video editor and motion designer</span><a href="#top">Back to top</a></footer>
+ </div>
+</section>
+
+<script>
+{
+const T=[[[0,14,'#ffb38a'],[15,58,'#c8b8ff'],[59,100,'#c8b8ff']],[[8,30,'#fff1b8'],[44,70,'#9fe6bf']],[[0,100,'#ffd6e7']]];
+document.getElementById('tlc').insertAdjacentHTML('afterbegin',T.map(r=>`<div class="row">${r.map(([a,b,c])=>`<i style="left:${a}%;width:${b-a}%;background:${c}"></i>`).join('')}</div>`).join(''));
+const tc=document.getElementById('tc');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const t0=performance.now();const p=n=>String(n).padStart(2,'0');const tick=()=>{const s=Math.floor(((performance.now()-t0)/1000)%10*20);tc.textContent=`00:${p(Math.floor(s/60))}:${p(s%60)}`;requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+
+const V={long:['oL-FQrlWu6c','IFsB_eE72Rw','jGkIuxr_Ifs','AqpS3sqq0Rc','vIOUUD7uSRk','nip6FXrTSds'],short:['XNvXqpryrTE','6sndG8DcQPs','lFakBKVEfUA','qowFPrbFz5A','Lhi4VweDCPc'],sab:['5-SfL3xNQso','qiOKqEadVpk']};
+const LBL={long:['YouTube long-form','16:9'],short:['YouTube Short','9:16'],sab:['Sab Ka Gyan','16:9']};
+const G=[['#ffd6e7','#c8b8ff','#8f7bff'],['#fff1b8','#ffcf8a','#ff9a6b'],['#c9f4dd','#8fe3c0','#4fc3a1'],['#dcd3ff','#a995ff','#6b4dff'],['#ffdcc8','#ffb3c7','#e889b8'],['#d6f0ff','#9fd0ff','#6aa8ff']];
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const thumb=(i,id,k)=>{const g=G[i%G.length];seed=31+i*97;let b='';for(let j=0;j<3;j++){const s=30+rnd()*45;b+=`<span class="blob" style="width:${s}%;aspect-ratio:1;left:${(rnd()*80-10).toFixed(0)}%;top:${(rnd()*80-20).toFixed(0)}%;background:radial-gradient(circle at 35% 30%,#ffffffaa,${g[j%3]} 45%,${g[(j+1)%3]})"></span>`}
+ const yt=`<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()">`;
+ return `<div class="th" style="background:linear-gradient(150deg,${g[0]},${g[1]} 60%,${g[2]})">${b}${yt}<span class="sph"></span></div>`};
+const grid=document.getElementById('grid');
+const show=k=>{grid.className='grid'+(k==='short'?' short':'');
+ grid.innerHTML=V[k].map((id,i)=>`<a class="vc" href="https://www.youtube.com/${k==='short'?'shorts/':'watch?v='}${id}">${thumb(i+(k==='short'?2:k==='sab'?4:0),id,k).replace(/<\/div>$/,`<span class="fmt">${LBL[k][1]}</span></div>`)}<div class="vm"><b>${LBL[k][0]}</b><span>Watch ↗</span></div></a>`).join('');
+ document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));
+show('long');
+
+const R=[['#ffdcc8','Documentary','True-story shorts','Hinglish shorts on Cold War missions and spy operations, with 3D maps and archive-style motion.'],
+ ['#c9f4dd','Storytelling','Animated story videos','Fables and Akbar-Birbal stories told with a moving 3D camera for family audiences.'],
+ ['#dcd3ff','Explainer','YouTube explainers','Car loans and EMIs, car brands of the world, logo histories: numbers turned into clear visuals.'],
+ ['#d6f0ff','Corporate','Company films','An anniversary film series, an investor film and a staff onboarding video for a finance company.'],
+ ['#fff1b8','Ads','SaaS and brand ads','30 to 60 second motion graphics ads for a tech brand and an industrial services company.'],
+ ['#ffd6e7','Social','LinkedIn and trend reels','Personal-brand reels for professionals and quick trend-style edits for Instagram and Shorts.']];
+document.getElementById('rlist').innerHTML=R.map(([c,tag,t,d])=>`<div class="ri"><em style="background:${c}">${tag}</em><b>${t}</b><p>${d}</p></div>`).join('');
+
+const defs=(id,a,b,c)=>`<defs><radialGradient id="${id}" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="${a}"/><stop offset=".55" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></radialGradient></defs><ellipse cx="38" cy="70" rx="24" ry="4" fill="#2b1f6b" opacity=".15"/>`;
+const hl='<ellipse cx="26" cy="20" rx="9" ry="5" fill="#fff" opacity=".55" transform="rotate(-25 26 20)"/>';
+const ic={
+ yt:defs('a','#ffb3a0','#ff6b5a','#e2453a')+'<rect x="8" y="14" width="60" height="46" rx="16" fill="url(#a)"/>'+hl+'<path d="M31 27 L49 37 L31 47Z" fill="#fff"/>',
+ sh:defs('b','#fff3b0','#ffd34d','#f0a800')+'<rect x="22" y="6" width="32" height="60" rx="10" fill="url(#b)"/><rect x="27" y="13" width="22" height="40" rx="5" fill="#fff" opacity=".85"/><path d="M34 27 L44 33 L34 39Z" fill="#f0a800"/>'+'<ellipse cx="30" cy="12" rx="5" ry="2" fill="#fff" opacity=".6"/>',
+ ai:defs('c','#e3dbff','#a995ff','#6b4dff')+'<path d="M38 6 C40 26 46 32 66 36 C46 40 40 46 38 66 C36 46 30 40 10 36 C30 32 36 26 38 6Z" fill="url(#c)"/><circle cx="60" cy="14" r="6" fill="#ffd34d"/><ellipse cx="33" cy="24" rx="3" ry="6" fill="#fff" opacity=".6"/>',
+ mg:defs('d','#d2fbe6','#6fe0a8','#22b073')+'<circle cx="30" cy="40" r="20" fill="url(#d)"/><rect x="40" y="10" width="28" height="28" rx="9" fill="#a995ff"/><ellipse cx="22" cy="31" rx="7" ry="4" fill="#fff" opacity=".55" transform="rotate(-25 22 31)"/><rect x="44" y="13" width="14" height="4" rx="2" fill="#fff" opacity=".5"/>',
+ co:defs('e','#d6f0ff','#7fbaff','#3f82f0')+'<rect x="10" y="22" width="56" height="40" rx="12" fill="url(#e)"/><path d="M28 22 V16 a6 6 0 0 1 6-6 h8 a6 6 0 0 1 6 6 V22" fill="none" stroke="#3f82f0" stroke-width="5"/><rect x="10" y="38" width="56" height="5" fill="#fff" opacity=".5"/><ellipse cx="22" cy="28" rx="7" ry="3" fill="#fff" opacity=".6"/>',
+ ad:defs('f','#ffd6e7','#ff8fba','#e0528f')+'<path d="M10 28 H24 L52 12 V62 L24 46 H10Z" fill="url(#f)" stroke-linejoin="round"/><path d="M58 26 Q66 37 58 48" stroke="#a995ff" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="34" cy="24" rx="7" ry="3" fill="#fff" opacity=".6" transform="rotate(-28 34 24)"/>'
+};
+const S=[['yt','YouTube long-form','Full edits for faceless and face-cam channels: hooks, pacing, B-roll, captions and retention-first structure.'],
+ ['sh','Shorts, Reels and trends','Vertical edits that ride current trends, with punchy captions, sound design and fast cuts.'],
+ ['ai','AI videos','AI-generated scenes, characters and voiceovers blended into a clean, believable edit.'],
+ ['mg','Motion graphics and SaaS','Product walkthroughs, UI animations, charts and maps in a polished software-brand style.'],
+ ['co','Corporate videos','Company films, onboarding, testimonials and impact reports turned into short, watchable videos.'],
+ ['ad','Ads and social media','Short ads and promos for brands and local businesses, sized for every platform.']];
+document.getElementById('sgrid').innerHTML=S.map(([k,t,d])=>`<div class="s"><svg viewBox="0 0 76 76" aria-hidden="true">${ic[k]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const msg=document.getElementById('msg');
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('https://www.linkedin.com/in/sarfraj-shaikh-59870b194/');msg.textContent='Link copied.'}catch(e){msg.textContent='Copy failed. Select the link below instead.'}});
+}
+</script>
+</body>
+</html>
