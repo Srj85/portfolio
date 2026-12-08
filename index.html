@@ -105,7 +105,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 </style>
 <section class="band facts">
  <div class="wrap">
-  <div class="fc" style="background:var(--butter)"><b>205K</b><p>subscribers on Sab Ka Gyan, my own Hinglish channel</p></div>
+  <div class="fc" style="background:var(--butter)"><b>205K</b><p>subscribers on <a href="https://www.youtube.com/@sabkagyan7588">Sab Ka Gyan</a>, my own Hinglish channel</p></div>
   <div class="fc" style="background:var(--mint)"><b>Many</b><p>YouTube channels set up and grown from zero</p></div>
   <div class="fc" style="background:var(--peach)"><b>8 yrs</b><p>editing videos professionally since 2019</p></div>
   <div class="fc" style="background:var(--lilac)"><b>A to Z</b><p>idea, script, voiceover, edit, motion graphics, delivery</p></div>
@@ -164,6 +164,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
    </div>
   </div>
   <div class="grid" id="grid"></div>
+  <p id="chl" style="margin:22px 0 0;display:none"><a class="btn pri" href="https://www.youtube.com/@sabkagyan7588">Visit the Sab Ka Gyan channel ↗</a></p>
  </div>
 </section>
 
@@ -313,7 +314,7 @@ document.getElementById('tlc').insertAdjacentHTML('afterbegin',T.map(r=>`<div cl
 const tc=document.getElementById('tc');
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const t0=performance.now();const p=n=>String(n).padStart(2,'0');const tick=()=>{const s=Math.floor(((performance.now()-t0)/1000)%10*20);tc.textContent=`00:${p(Math.floor(s/60))}:${p(s%60)}`;requestAnimationFrame(tick)};requestAnimationFrame(tick)}
 
-const V={long:['oL-FQrlWu6c','IFsB_eE72Rw','jGkIuxr_Ifs','AqpS3sqq0Rc','vIOUUD7uSRk','nip6FXrTSds'],short:['NTRW9tIxC2A','Wrb6qNiK998','XNvXqpryrTE','6sndG8DcQPs','lFakBKVEfUA','qowFPrbFz5A','Lhi4VweDCPc'],sab:['5-SfL3xNQso','qiOKqEadVpk']};
+const V={long:['oL-FQrlWu6c','IFsB_eE72Rw','jGkIuxr_Ifs','AqpS3sqq0Rc','vIOUUD7uSRk','nip6FXrTSds'],short:['NTRW9tIxC2A','Wrb6qNiK998','XNvXqpryrTE','6sndG8DcQPs','lFakBKVEfUA','qowFPrbFz5A','Lhi4VweDCPc'],sab:['VruEkwKw79Y','kdu9OBhUOdc','e7vYAGDUHbU','m5nan9ULOY4','5-SfL3xNQso','qiOKqEadVpk']};
 const LBL={long:['YouTube long-form','16:9'],short:['YouTube Short','9:16'],sab:['Sab Ka Gyan','16:9']};
 const G=[['#ffd6e7','#c8b8ff','#8f7bff'],['#fff1b8','#ffcf8a','#ff9a6b'],['#c9f4dd','#8fe3c0','#4fc3a1'],['#dcd3ff','#a995ff','#6b4dff'],['#ffdcc8','#ffb3c7','#e889b8'],['#d6f0ff','#9fd0ff','#6aa8ff']];
 let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
@@ -323,7 +324,7 @@ const thumb=(i,id,k)=>{const g=G[i%G.length];seed=31+i*97;let b='';for(let j=0;j
 const grid=document.getElementById('grid');
 const show=k=>{grid.className='grid'+(k==='short'?' short':'');
  grid.innerHTML=V[k].map((id,i)=>`<a class="vc" href="https://www.youtube.com/${k==='short'?'shorts/':'watch?v='}${id}">${thumb(i+(k==='short'?2:k==='sab'?4:0),id,k).replace(/<\/div>$/,`<span class="fmt">${LBL[k][1]}</span></div>`)}<div class="vm"><b>${LBL[k][0]}</b><span>Watch ↗</span></div></a>`).join('');
- document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+ document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));document.getElementById('chl').style.display=k==='sab'?'block':'none'};
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));
 show('long');
 document.querySelectorAll('.yt').forEach(el=>el.querySelector('.play').addEventListener('click',()=>{el.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${el.dataset.id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube video"></iframe>`}));
